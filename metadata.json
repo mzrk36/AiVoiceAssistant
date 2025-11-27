@@ -1,0 +1,7 @@
+{
+  "name": "Amour AI - Romantic Voice Companion",
+  "description": "An emotionally intelligent, multilingual voice companion for romantic and flirtatious conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
